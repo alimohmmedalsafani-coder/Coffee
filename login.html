@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تسجيل الدخول</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+<body>
+  <div class="layout">
+    <header class="header">
+      <div class="wrap">
+        <h1 class="h3 m-0">أريج البن</h1>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <div class="wrap">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+          <li><a href="about.html" class="nav-link">من نحن</a></li>
+          <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+          <li><a href="login.html" class="nav-link">تسجيل الدخول</a></li>
+          <li><a href="areg.html" class="nav-link">إنشاء حساب</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <aside class="sidebar">
+      <h2 class="h5 mb-3">إرشادات</h2>
+      <p class="text-small mb-0">يرجى إدخال بريد إلكتروني صحيح وكلمة مرور لا تقل عن 8 رموز وتحتوي حروفًا وأرقامًا.</p>
+    </aside>
+
+    <main class="content">
+      <h2 class="h4 mb-3"><i class="fa-solid fa-right-to-bracket me-2"></i>تسجيل الدخول</h2>
+      <form action="#" method="post" class="flex flex-12">
+        <div class="span-6">
+          <label for="email" class="label">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" class="input" required  placeholder="email"/>
+        </div>
+        <br>
+        <div class="span-6">
+          <label for="password" class="label">كلمة المرور</label>
+          <input type="password" id="password" name="password" class="input" required minlength="8" placeholder="*****"/>
+        </div>
+        <div class="span-12">
+          <button type="submit" class="btn btn-success"><i class="fa-solid fa-arrow-right-to-bracket ms-1"></i>دخول</button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-row">
+        <small>© 2025 أريج البن - جميع الحقوق محفوظة</small>
+        
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

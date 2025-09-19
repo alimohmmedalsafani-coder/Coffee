@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>إنشاء حساب</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/areg.css" />
+</head>
+<body>
+  <div class="layout">
+    <header class="header">
+      <div class="wrap">
+        <h1 class="h3 m-0">أريج البن</h1>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <div class="wrap">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+          <li><a href="about.html" class="nav-link">من نحن</a></li>
+          <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+          <li><a href="login.html" class="nav-link">تسجيل الدخول</a></li>
+          <li><a href="areg.html" class="nav-link">إنشاء حساب</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <aside class="sidebar">
+      <h2 class="h5 mb-3">نصائح</h2>
+      <ul class="list text-small mb-0 ps-3">
+        <li>استعمل بريدًا صحيحًا</li>
+        <li>اختر كلمة مرور قوية</li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <h2 class="h4 mb-3"><i class="fa-solid fa-user-plus me-2"></i>إنشاء حساب</h2>
+      <form action="#" method="post" class="flex flex-12">
+        <div class="span-6">
+          <label for="username" class="label">اسم المستخدم</label>
+          <input type="text" id="username" name="username" class="input" required minlength="3" />
+        </div>
+        <br>
+        <div class="span-6">
+          <label for="email" class="label">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" class="input" required />
+        </div>
+        <br>
+        <div class="span-6">
+          <label for="phone" class="label">رقم الهاتف</label>
+          <input type="tel" id="phone" name="phone" class="input" inputmode="tel" pattern="[0-9\s+()-]{8,}" title="أدخل رقم هاتف صالح" />
+        </div>
+        <br>
+        <div class="span-6">
+          <label for="password" class="label">كلمة المرور</label>
+          <input type="password" id="password" name="password" class="input" required minlength="8"/>
+          <br>
+        </div>
+        <div class="col-12">
+          <button type="submit" class="btn btn-primary"><i class="fa-solid fa-user-check ms-1"></i>تسجيل</button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-row">
+        <small>© 2025 أريج البن - جميع الحقوق محفوظة</small>
+        
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
